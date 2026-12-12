@@ -33,3 +33,7 @@ React, TypeScript and Vite. The initial scaffold uses plain CSS; Tailwind, chart
 
 ## Privacy and nutrition
 This repository is public. Do not commit personal health data, private plans or credentials. Nutritional values are estimates unless verified; qualitative scores are not validated clinical measures. No license has been selected yet.
+
+## Approved visual design
+
+The authoritative [MNP Design Standard v1.0](docs/design-system.md) specifies the editorial desktop layout, mobile-first meal card, split-panel infographic, Botanical light theme and Graphite dark theme. Implementation and accessibility testing remain pending.
