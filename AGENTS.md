@@ -1,0 +1,14 @@
+# Agent instructions
+
+Read docs/project-context.md, docs/architecture.md, docs/requirements.md, docs/roadmap.md, docs/design-system.md, docs/meal-inventory.md and docs/standards/mnp-v1.0.md before implementation.
+
+- Preserve React, TypeScript and Vite unless an architectural change is documented.
+- Keep domain logic independent of UI. Validate data and test calculations.
+- Never invent historical recipes, nutrient values, scores or source citations. Mark missing values explicitly.
+- Treat scores as qualitative until a documented rubric is approved.
+- Keep personal health data, credentials and private plans out of this public repository.
+- Use accessible, responsive UI and stable meal IDs. Store private planning state locally.
+- Run build and relevant tests before reporting completion. Report failures and untested behavior.
+- Update README and relevant documentation with each substantive change.
+- Work on a feature branch; review diffs before merging. Do not deploy or change repository settings without approval.
+- Use concise documentation, active voice and no em dashes.
