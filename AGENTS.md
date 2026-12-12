@@ -12,3 +12,5 @@ Read docs/project-context.md, docs/architecture.md, docs/requirements.md, docs/r
 - Update README and relevant documentation with each substantive change.
 - Work on a feature branch; review diffs before merging. Do not deploy or change repository settings without approval.
 - Use concise documentation, active voice and no em dashes.
+
+- Follow the approved MNP Design Standard v1.0 in docs/design-system.md for all visual implementation. Do not substitute layouts or palettes without explicit approval.
