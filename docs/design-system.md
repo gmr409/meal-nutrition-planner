@@ -47,3 +47,12 @@ Use realistic food photography, natural lighting, neutral backgrounds, consisten
 ## Implementation status
 
 The layouts and Botanical/Graphite themes are approved. Application implementation, final typography, reference image asset integration and accessibility testing remain pending.
+
+## Visual references
+
+| Layout | Botanical | Graphite |
+|---|---|---|
+| Desktop | [Reference](design-references/desktop-botanical.svg) | [Reference](design-references/desktop-graphite.svg) |
+| Mobile | [Reference](design-references/mobile-botanical.svg) | [Reference](design-references/mobile-graphite.svg) |
+
+These SVGs specify visual hierarchy and exact semantic theme colors. The bowl illustration is a placeholder for approved food photography. Sample nutritional figures and overall score are provisional; per-criterion scores remain unavailable. Do not use the figures as validated recipe data. The written standard controls any conflict. Mobile expandable sections are depicted in their collapsed state. SVG files are static, not an implementation or accessibility test.
