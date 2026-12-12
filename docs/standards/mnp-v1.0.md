@@ -1,0 +1,3 @@
+# Meal Nutrition Profile v1.0
+
+Each profile includes a meal photograph, name, description, numbered ingredients and portions, qualitative score, estimated calories, protein, carbohydrates, total and saturated fat, fiber, total and added sugars, sodium, omega-3 and relevant micronutrients. Include macro distribution and optimization notes. Use forest green, pale green and white, with blue protein, green carbohydrates and gold fat indicators. Target score: 95/100. Scores are qualitative until a validated rubric exists. Unknown nutrients must be marked unavailable. The savory breakfast bowl is the approved visual reference.
