@@ -1,2 +1,35 @@
-# meal-nutrition-planner
-A nutrition analysis, meal planning, and grocery management application featuring standardized Meal Nutrition Profiles (MNP).
+# Meal Nutrition Planner
+
+A nutrition analysis, meal planning and grocery management application featuring standardized Meal Nutrition Profiles (MNP).
+
+## Status
+Version 0.1.0: initial scaffold. The application shell is implemented; meal records, MNP assets, planning and grocery workflows are pending. Build and browser tests have not yet been run.
+
+## Development
+Install a supported Node.js release (Node 22 recommended), then run:
+
+```sh
+npm install
+npm run dev
+```
+
+Create a production build with `npm run build` and preview with `npm run preview`.
+
+## Architecture
+React, TypeScript and Vite. The initial scaffold uses plain CSS; Tailwind, charts, schema validation and automated tests are planned. Personal planning state will remain in browser-local storage. GitHub Pages deployment is planned, not configured.
+
+## Documentation
+- [Architecture](docs/architecture.md)
+- [Requirements](docs/requirements.md)
+- [MNP v1.0 standard](docs/standards/mnp-v1.0.md)
+
+## Roadmap
+1. Recover historical recipes, five-day plan and grocery standard v3.0.
+2. Define ingredient and meal schemas, nutrient provenance and scoring rules.
+3. Optimize meals and publish individual profiles with MNP visuals.
+4. Implement weekly meal planning and serving adjustment.
+5. Implement grocery aggregation and shopping checklists.
+6. Add tests, CI and GitHub Pages deployment.
+
+## Privacy and nutrition
+This repository is public. Do not commit personal health data, private plans or credentials. Nutritional values are estimates unless verified; qualitative scores are not validated clinical measures. No license has been selected yet.
