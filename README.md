@@ -16,10 +16,10 @@ npm run dev
 Create a production build with `npm run build` and preview with `npm run preview`.
 
 ## Architecture
-React, TypeScript and Vite. The initial scaffold uses plain CSS; Tailwind, charts, schema validation and automated tests are planned. Personal planning state will remain in browser-local storage. GitHub Pages deployment is planned, not configured.
+React, TypeScript and Vite. The initial scaffold uses plain CSS; Tailwind, charts, schema validation and automated tests are planned. The MVP will bundle meal data with the site and store personal planning state in browser-local storage. GitHub Pages deployment is planned, not configured. A backend persistence strategy remains undecided.
 
 ## Documentation
-- [Architecture](docs/architecture.md)
+- [Architecture and logical diagram](docs/architecture.md#logical-architecture)
 - [Requirements](docs/requirements.md)
 - [MNP v1.0 standard](docs/standards/mnp-v1.0.md)
 
@@ -30,6 +30,9 @@ React, TypeScript and Vite. The initial scaffold uses plain CSS; Tailwind, chart
 4. Implement weekly meal planning and serving adjustment.
 5. Implement grocery aggregation and shopping checklists.
 6. Add tests, CI and GitHub Pages deployment.
+7. Add local plan export and import, then evaluate backend persistence for sync, accounts, meal editing, sharing and food data management.
+
+See the [development roadmap](docs/roadmap.md) for scope and dependencies.
 
 ## Privacy and nutrition
 This repository is public. Do not commit personal health data, private plans or credentials. Nutritional values are estimates unless verified; qualitative scores are not validated clinical measures. No license has been selected yet.
