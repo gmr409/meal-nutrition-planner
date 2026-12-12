@@ -1,3 +1,9 @@
 # Meal Nutrition Profile v1.0
 
-Each profile includes a meal photograph, name, description, numbered ingredients and portions, qualitative score, estimated calories, protein, carbohydrates, total and saturated fat, fiber, total and added sugars, sodium, omega-3 and relevant micronutrients. Include macro distribution and optimization notes. Use forest green, pale green and white, with blue protein, green carbohydrates and gold fat indicators. Target score: 95/100. Scores are qualitative until a validated rubric exists. Unknown nutrients must be marked unavailable. The savory breakfast bowl is the approved visual reference.
+Each profile includes a meal photograph, name, description, stable ID, category, serving size, numbered ingredients and portions, qualitative score, estimated calories, protein, carbohydrates, total and saturated fat, fiber, total and added sugars, sodium, omega-3 and relevant micronutrients. Include macro distribution, eight weighted assessment criteria, optimization notes, preparation instructions and timing, dietary considerations, allergens, grocery integration, recipe revision and nutritional verification status.
+
+Minimum acceptable score: 95/100 for every meal. Scores are qualitative until a reproducible rubric and verified inputs are available. Unknown nutrients must be marked unavailable.
+
+## Authoritative visual standard
+
+Follow [MNP Design Standard v1.0](../design-system.md): Option B editorial desktop layout, Option D mobile-first meal card and Option A shareable landscape infographic with details on the left. Botanical light and Graphite dark are the approved themes. This supersedes the earlier savory breakfast bowl layout and palette as the authoritative visual direction. Keep nutritional data independent of photography and presentation.
