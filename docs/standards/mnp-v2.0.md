@@ -40,3 +40,7 @@ Use the approved editorial desktop layout (Option B), mobile-first meal card (Op
 The owner approved the five normative specifications and their scoring rules on December 13, 2026. Changes to approved rules require explicit owner approval and a version increment. Historical scores must not be silently certified. Approval of the functional specification does not establish clinical validity, source-data verification, implementation completeness or test completion.
 
 Implementation acceptance requires the shared and profile-specific synthetic tests, reproducible nutrient calculations, constraint enforcement, missing-data handling and optimization outcome tests. The software implementation and automated testing remain pending.
+
+## Proposed successor extension
+
+The [classification and flexible planning extension](meal-classification-and-planning.md) proposes MNP v2.1 and profile v1.1. It does not alter the approved v2.0 scoring rules until approved and adopted.
