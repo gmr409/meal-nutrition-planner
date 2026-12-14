@@ -1,0 +1,5 @@
+# Recipe library
+
+Structured curated recipe records grouped by descriptive category; stable ID and immutable revision ID, not directory location, establish identity. A recipe might support several categories and scoring classes without duplication. Validate against ../../schemas/recipe.schema.json. Preserve original and optimized revisions. Store historical assessments separately under ../assessments. Do not promote historical estimates to current MNP v2.1 results. Unknown edible gram conversions block scoring until resolved. Recipe edits require a new revision and reassessment. Use explicit references to ingredient catalog IDs; provisional ingredient IDs require reconciliation before production. Do not publish private plans or health data.
+
+The first migrated recipe is breakfast/mixed-berry-fig-greek-yogurt-bowl.json. Lunch and dinner directories are reserved for future records. The physical production assessment schema, verified ingredient catalog and validation tooling remain MNP-002/MNP-004 deliverables.
