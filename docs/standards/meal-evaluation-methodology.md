@@ -1,12 +1,16 @@
-# Meal evaluation methodology v2.0
+# Meal evaluation methodology v2.1
 
 Status: Approved by the repository owner on December 13, 2026. All numeric thresholds and scoring functions in this specification are MNP engineering choices, not published diet rules or clinical targets. Historical scores are provisional and must not be silently migrated. Scope: adult general meal evaluation, not medical diet prescription or daily energy planning.
 
 ## Inputs and nutrient calculation
 
-Require meal ID, recipe revision, meal category (breakfast, lunch, dinner), positive serving count, ingredient ID and edible mass in grams for each ingredient, preparation state, source ID/version, nutrient values per 100 g, classification tags and selected profile ID/version. Convert household measures using food-specific measured mass or source portion weight; reject unresolved conversions. For nutrient j, N_j = sum_i(m_i * n_ij / 100) / servings. For labels per serving of mass b_i, n_ij = 100 * label_ij / b_i. Match cooked weights to cooked entries, raw to raw. If modeling cooking losses, use documented yield and retention factors once, not again on cooked entries. Include oils, salt, sauces and drinks. Sodium from pure sodium chloride is approximately 393 mg/g. Use source energy, not a forced 4/4/9 reconstruction. Macro energy distribution, if shown, is approximate: 4P, 4C, 9F divided by their sum, with fiber and alcohol limitations disclosed.
+Require meal ID, recipe revision, meal occasion and explicit scoring class (breakfast, lunch, dinner, snack or another supported class), positive serving count, ingredient ID and edible mass in grams for each ingredient, preparation state, source ID/version, nutrient values per 100 g, classification tags and selected profile ID/version. Convert household measures using food-specific measured mass or source portion weight; reject unresolved conversions. For nutrient j, N_j = sum_i(m_i * n_ij / 100) / servings. For labels per serving of mass b_i, n_ij = 100 * label_ij / b_i. Match cooked weights to cooked entries, raw to raw. If modeling cooking losses, use documented yield and retention factors once, not again on cooked entries. Include oils, salt, sauces and drinks. Sodium from pure sodium chloride is approximately 393 mg/g. Use source energy, not a forced 4/4/9 reconstruction. Macro energy distribution, if shown, is approximate: 4P, 4C, 9F divided by their sum, with fiber and alcohol limitations disclosed.
 
 Use [USDA FoodData Central documentation](https://fdc.nal.usda.gov/data-documentation/) for generic foods (prefer matching Foundation, then SR Legacy or FNDDS for prepared foods), current manufacturer Nutrition Facts for exact branded items, then matching FDC Branded Foods. For missing micronutrients, a separately recorded matching generic estimate is permissible only with explicit substitution flag. Use [FDA Nutrition Facts guidance](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/changes-nutrition-facts-label) for added sugar definitions. Record FDC ID or label URL, retrieval date, data type, food state, basis, nutrient units and estimated/source-reported status per nutrient. Do not equate label rounding or database estimates with laboratory verification. Do not infer added sugars by subtracting total sugar or use missing values as zero.
+
+## Classification-specific parameters
+
+Apply the approved [classification and flexible planning extension](meal-classification-and-planning.md). Resolve the selected profile version and scoring class before evaluation; retain the resolved parameter snapshot. The extension supplies snack-specific micronutrient targets and Power group denominators. Existing main-meal parameters and all other scoring rules remain unchanged.
 
 ## Scoring functions
 
@@ -26,7 +30,7 @@ S = sum(w_k*f_k), weights sum to 100. Deductions per criterion = w_k*(1-f_k). Co
 
 ## Profile-specific modifiers
 
-Abs Diet: replace protein factor with 0.7*floorScore(P,Pmin)+0.2*proteinQuality+0.1*floorScore(powerGroups,3); groups count only qualifying portions (>=20 g edible weight per group; oils/nut butter >=5 g; whey >=10 g), no duplicate group credit; assign each ingredient at most one primary group. South Beach: use common factors and stricter carbohydrate/fat thresholds. Beach Abs: use Abs protein factor and hybrid parameter set. No phase 1 restriction. Profile files specify exact weights and thresholds. The modifier is an MNP design choice, not an original diet formula.
+Abs Diet: replace protein factor with 0.7*floorScore(P,Pmin)+0.2*proteinQuality+0.1*floorScore(powerGroups,Gtarget); Gtarget is 3 for main meals and 2 for snacks; groups count only qualifying portions (>=20 g edible weight per group; oils/nut butter >=5 g; whey >=10 g), no duplicate group credit; assign each ingredient at most one primary group. South Beach: use common factors and stricter carbohydrate/fat thresholds. Beach Abs: use Abs protein factor and hybrid parameter set. No phase 1 restriction. Profile files specify exact weights and thresholds. The modifier is an MNP design choice, not an original diet formula.
 
 ## Missing data and constraints
 
