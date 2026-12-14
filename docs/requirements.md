@@ -17,3 +17,7 @@ Select a versioned nutrition profile (Abs Diet, South Beach or Beach Abs) before
 ## Flexible planning extension
 
 See [classification and planning extension](standards/meal-classification-and-planning.md) for the approved v2.1 scoring parameters, data contract and acceptance scenarios. Apply the approved versioned parameters.
+
+## Recipe management
+
+Store curated recipes and immutable revisions independently from meal plans; support reuse across plans and profile-specific assessments. The initial repository storage contract is documented in [recipe storage](recipe-storage.md). Maintain ingredient quantities, source provenance, asset references and explicit unknown values. Dynamic in-app editing and cross-device persistence remain future work.

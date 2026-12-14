@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "recipeId": "mixed-berry-fig-greek-yogurt-bowl",
+  "assessments": [
+    {
+      "id": "mixed-berry-fig-greek-yogurt-bowl-r1-legacy",
+      "revisionId": "r1",
+      "profileId": null,
+      "profileVersion": null,
+      "evaluationVersion": null,
+      "scoringClassId": null,
+      "parameterVersion": null,
+      "status": "historical-provisional",
+      "score": null,
+      "historicalScore": 89,
+      "nutrients": {},
+      "provenance": "Historical qualitative rating from conversation; not a v2.1 assessment."
+    },
+    {
+      "id": "mixed-berry-fig-greek-yogurt-bowl-r2-legacy",
+      "revisionId": "r2",
+      "profileId": null,
+      "profileVersion": null,
+      "evaluationVersion": null,
+      "scoringClassId": null,
+      "parameterVersion": null,
+      "status": "historical-provisional",
+      "score": null,
+      "historicalScore": 97,
+      "nutrients": {
+        "energyKcal": 526,
+        "proteinG": 54,
+        "carbohydratesG": 61,
+        "totalFatG": 12,
+        "fiberG": 11,
+        "sodiumMg": null,
+        "saturatedFatG": null,
+        "addedSugarG": null,
+        "totalSugarG": null
+      },
+      "provenance": "Historical estimates transcribed from generated infographic; no ingredient-level nutrient sources. Not a v2.1 assessment; do not use as verified totals."
+    }
+  ]
+}

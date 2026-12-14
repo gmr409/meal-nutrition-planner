@@ -3,7 +3,7 @@
 A nutrition analysis, meal planning and grocery management application featuring standardized Meal Nutrition Profiles (MNP).
 
 ## Status
-Version 0.1.0: initial scaffold. The application shell is implemented; meal records, MNP assets, planning and grocery workflows are pending. Build and browser tests have not yet been run.
+Version 0.1.0: initial scaffold. The application shell is implemented; a provisional recipe storage bootstrap is present; verified meal records, MNP assets, planning and grocery workflows are pending. Build and browser tests have not yet been run.
 
 ## Development
 Install a supported Node.js release (Node 22 recommended), then run:
@@ -21,6 +21,7 @@ React, TypeScript and Vite. The initial scaffold uses plain CSS; Tailwind, chart
 ## Documentation
 - [Architecture and n-tier logical diagram](docs/architecture.md#logical-architecture)
 - [Requirements](docs/requirements.md)
+- [Recipe storage and migration status](docs/recipe-storage.md)
 - [MNP v2.1 standard](docs/standards/mnp-v2.1.md)
 - [Approved MNP v2.1 classification and flexible planning extension](docs/standards/meal-classification-and-planning.md)
 

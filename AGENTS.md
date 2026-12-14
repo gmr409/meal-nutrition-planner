@@ -35,3 +35,7 @@ Read docs/project-context.md, docs/architecture.md, docs/requirements.md, docs/r
 Read docs/standards/meal-evaluation-methodology.md, docs/standards/meal-optimization-methodology.md and docs/standards/nutrition-profiles/ before nutrition engine implementation. These numeric rules were approved on December 13, 2026. Implement the approved versions and execute their acceptance tests. Changes require explicit owner approval and a version increment. Use the selected profile version for both scoring and optimization. Preserve missing data, provenance, recipe revisions and unrounded score comparisons. Do not certify historical scores or claim clinical validation.
 
 Apply the approved classification extension in docs/standards/meal-classification-and-planning.md. Preserve scoring class and parameter version, support variable daily meal counts, and run the CL acceptance scenarios.
+
+## Recipe storage governance
+
+Read docs/recipe-storage.md and data/recipes/README.md before migrating recipes. Preserve immutable revisions, separate historical provisional assessments from current MNP v2.1 scores, validate references and units, and do not publish third-party assets without appropriate permission.

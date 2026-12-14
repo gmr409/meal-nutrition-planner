@@ -40,3 +40,7 @@ Ingredient records define canonical units and grocery categories. Meal records r
 ## Flexible meal planning
 
 Represent each plan day as an ordered collection of planned meal entries, each referencing a recipe revision, serving multiplier, occasion and scoring class. Timing is optional. Do not encode breakfast, lunch and dinner as fixed fields. See [classification and planning extension](standards/meal-classification-and-planning.md) for the approved versioned scoring context and daily aggregation contract.
+
+## Curated recipe storage
+
+The initial storage contract is documented in [recipe storage](recipe-storage.md). Curated JSON recipes and immutable revisions reside in data/recipes, historical assessment archives in data/assessments, and published meal assets in public/assets/meals. The ingredient and executable profile catalogs remain pending. This does not introduce backend persistence or change the static-first deployment model.
