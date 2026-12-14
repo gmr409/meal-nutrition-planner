@@ -12,8 +12,8 @@ Recover the original five-day plan and Master Nutritional Grocery List v3.0 befo
 
 ## Approved nutrition engine requirements
 
-Select a versioned nutrition profile (Abs Diet, South Beach or Beach Abs) before scoring. Calculate reproducible per-serving nutrients, criterion points, deductions, score intervals and provenance. Optimize against the same selected profile with a minimum unrounded score of 95 and explicit feasibility and search-limit outcomes. See [evaluation](standards/meal-evaluation-methodology.md) and [optimization](standards/meal-optimization-methodology.md). Numeric rules were approved on December 13, 2026. See [MNP v2.0](standards/mnp-v2.0.md).
+Select a versioned nutrition profile (Abs Diet, South Beach or Beach Abs) before scoring. Calculate reproducible per-serving nutrients, criterion points, deductions, score intervals and provenance. Optimize against the same selected profile with a minimum unrounded score of 95 and explicit feasibility and search-limit outcomes. See [evaluation](standards/meal-evaluation-methodology.md) and [optimization](standards/meal-optimization-methodology.md). Numeric rules were approved on December 13, 2026. See [MNP v2.1](standards/mnp-v2.1.md).
 
 ## Flexible planning extension
 
-See [classification and planning extension](standards/meal-classification-and-planning.md) for the proposed v2.1 scoring parameters, data contract and acceptance scenarios. Do not activate proposed numeric rules before approval.
+See [classification and planning extension](standards/meal-classification-and-planning.md) for the approved v2.1 scoring parameters, data contract and acceptance scenarios. Apply the approved versioned parameters.
