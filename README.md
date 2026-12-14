@@ -19,7 +19,7 @@ Create a production build with `npm run build` and preview with `npm run preview
 React, TypeScript and Vite. The initial scaffold uses plain CSS; Tailwind, charts, schema validation and automated tests are planned. The MVP will bundle meal data with the site and store personal planning state in browser-local storage. GitHub Pages deployment is planned, not configured. A backend persistence strategy remains undecided.
 
 ## Documentation
-- [Architecture and logical diagram](docs/architecture.md#logical-architecture)
+- [Architecture and n-tier logical diagram](docs/architecture.md#logical-architecture)
 - [Requirements](docs/requirements.md)
 - [MNP v1.0 standard](docs/standards/mnp-v1.0.md)
 

@@ -6,35 +6,30 @@ The MVP is a static-first React and TypeScript application built with Vite. Feat
 
 ```mermaid
 flowchart TB
-    user[User] -->|Uses| ui
-    source[Curated meal and ingredient records] -->|Build-time validation| bundle[Static site bundle]
-    host[Static hosting<br/>GitHub Pages intended] -->|Serves| bundle
-
-    subgraph browser[Browser]
-        bundle --> ui
-        bundle --> data[Bundled meal and ingredient data]
-        subgraph app[React application]
-            ui[Accessible interface and hash routes]
-            library[Meal library and profiles]
-            planner[Weekly planner]
-            grocery[Grocery checklist]
-            domain[Domain logic<br/>nutrition and grocery calculations]
-            ui --> library
-            ui --> planner
-            ui --> grocery
-            library --> domain
-            planner --> domain
-            grocery --> domain
+    user[User] --> presentation
+    subgraph browser[Browser: MVP runtime]
+        direction TB
+        subgraph presentation[Presentation tier]
+            ui[React interface and hash routes<br/>Meal library and profiles · Weekly planner · Grocery checklist]
         end
-        data --> domain
-        planner <-->|Read and save plans| local[Browser local storage]
+        subgraph application[Application and domain tier]
+            logic[Planning and domain logic<br/>Nutrition calculations · Grocery aggregation]
+        end
+        subgraph data[Data tier]
+            catalog[Bundled meal and ingredient records]
+            local[Browser local storage<br/>Private plans]
+        end
+        ui --> logic
+        logic --> catalog
+        logic <-->|Read and save plans| local
     end
-
-    future[Future backend persistence<br/>strategy undecided]
-    app -.->|Future integration| future
+    source[Curated records] -->|Build-time validation| bundle[Static site bundle]
+    host[Static hosting<br/>GitHub Pages intended] -->|Serves| bundle
+    bundle --> browser
+    logic -.->|Potential future integration| backend[Future backend persistence<br/>Strategy undecided]
 ```
 
-The diagram describes the intended logical design, not completed implementation. Plans reference stable meal IDs and serving multipliers. Nutrition calculations preserve unavailable values, and grocery aggregation combines only compatible units. The future backend represents an open decision, not a selected database or service.
+These are logical tiers, not separate deployed servers. In the MVP, all three run in the browser and the site is served as static files. The diagram describes the intended design, not completed implementation. Plans reference stable meal IDs and serving multipliers. Nutrition calculations preserve unavailable values, and grocery aggregation combines only compatible units. The dashed future backend represents an open decision, not a selected database or service.
 
 ## Future persistence
 The backend persistence strategy is undecided. Future work should support cross-device plan sync and recovery, in-app meal editing with changes available across devices, accounts and multiple users, shared plans, and a larger or frequently updated food database. Evaluate storage, hosting, authentication, access controls, privacy, backup and migration before selecting a backend. Keep domain logic independent of storage so the MVP can evolve without rewriting nutrition or grocery calculations.

@@ -18,12 +18,14 @@ Read docs/project-context.md, docs/architecture.md, docs/requirements.md, docs/r
 ## Session routine
 
 ### Begin
+- When the user says "begin session", fetch the remote, switch to `main` and fast-forward pull from `origin/main`. Check for and preserve uncommitted work first. If switching or pulling is unsafe, or the branches have diverged, report the blocker without discarding changes.
 - Check `git status --short --branch` and `git branch -vv` to identify the current branch, uncommitted work and upstream.
 - Fetch from the remote when network access is available, then check whether the intended branch is behind or has diverged. Report network failures.
 - Preserve existing work. Do not switch branches or pull over uncommitted changes without checking their impact. Update the intended branch with a fast-forward pull when appropriate; do not merge or rebase automatically to resolve divergence.
 - Start new implementation work on a feature branch based on up-to-date `main`, unless the user directs otherwise.
 
 ### End
+- When the user says "end session", this authorizes committing the session's work, reviewing the diff, merging the feature branch into `main`, and pushing `main` to the remote. Fetch first and preserve unrelated work. If conflicts or other blockers prevent a safe merge or push, report them rather than discarding changes.
 - Review `git status` and summarize changes, verification results, outstanding work and the current branch.
-- Explain whether changes are committed and pushed so another workstation can access them. Commit or push only when authorized by the user.
+- Explain whether changes are committed, merged and pushed so another workstation can access them. Outside the "end session" instruction, commit or push only when authorized by the user.
 - Do not assume browser-local plans transfer between workstations. They remain on the originating browser until a transfer or sync feature is implemented.
