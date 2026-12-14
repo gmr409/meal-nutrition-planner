@@ -1,6 +1,6 @@
 # Meal Nutrition Profile (MNP) v2.0
 
-Status: Approved by the repository owner on December 13, 2026.
+Status: Superseded by [MNP v2.1](mnp-v2.1.md). Historical v2.0 approved December 13, 2026. For the original normative file versions, use main commit a1ce8f45899495cf214fc4b379e8228c5617713e.
 Supersedes: [MNP v1.0](mnp-v1.0.md).
 Visual standard: [MNP Design Standard v1.0](../design-system.md), unchanged.
 
@@ -40,3 +40,4 @@ Use the approved editorial desktop layout (Option B), mobile-first meal card (Op
 The owner approved the five normative specifications and their scoring rules on December 13, 2026. Changes to approved rules require explicit owner approval and a version increment. Historical scores must not be silently certified. Approval of the functional specification does not establish clinical validity, source-data verification, implementation completeness or test completion.
 
 Implementation acceptance requires the shared and profile-specific synthetic tests, reproducible nutrient calculations, constraint enforcement, missing-data handling and optimization outcome tests. The software implementation and automated testing remain pending.
+

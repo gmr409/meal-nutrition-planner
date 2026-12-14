@@ -1,6 +1,6 @@
-# South Beach evaluation profile v1.0
+# South Beach evaluation profile v1.1
 
-Status: Approved by the repository owner on December 13, 2026. Profile ID: south-beach. Uses [shared evaluation methodology v2.0](../meal-evaluation-methodology.md) and [optimization methodology](../meal-optimization-methodology.md). All numerical rules are approved MNP engineering rules, not clinical or author-defined standards.
+Status: Approved by the repository owner on December 13, 2026. Profile ID: south-beach. Uses [shared evaluation methodology v2.1](../meal-evaluation-methodology.md) and [optimization methodology](../meal-optimization-methodology.md). All numerical rules are approved MNP engineering rules, not clinical or author-defined standards.
 
 ## Dietary foundation
 
@@ -9,6 +9,8 @@ Status: Approved by the repository owner on December 13, 2026. Profile ID: south
 No Power 12 modifier. Apply the shared protein factor. Prefer qualifying carbohydrate sources and unsaturated fat via the greater weights and stricter thresholds below.
 
 ## Scoring parameters
+
+The approved [classification extension](../meal-classification-and-planning.md) adds snack scoring. Main-meal parameters and weights remain unchanged.
 
 | Criterion | Weight |
 |---|---:|
@@ -32,7 +34,22 @@ No Power 12 modifier. Apply the shared protein factor. Prefer qualifying carbohy
 | Added sugar maximum (g) | 5 | 5 |
 | Sodium maximum (mg) | 600 | 700 |
 
-Use shared micronutrient targets and classification rules. Protein factor = 0.8*floorScore(P,Pmin)+0.2*proteinQuality. Other factors use the shared formulas unchanged. Score = 20*E + 15*P + 15*F + 20*C + 15*Q + 5*M + 5*S + 5*R. Deduction for criterion k = weight_k*(1-factor_k). Full credit at thresholds; partial credit follows shared clamped linear functions. Unrounded score >=95 meets target; >=90 and <95 requires optimization; <90 requires revision. Hard constraints override scores. Unknown inputs result in null score and an interval, not assumed zero or reweighting. Preserve provenance and estimates per nutrient. Reference sources: [USDA FDC](https://fdc.nal.usda.gov/data-documentation/), exact manufacturer labels, [FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-new-nutrition-and-supplement-facts-labels) and shared source precedence.
+Use class-specific micronutrient targets and shared classification rules. Protein factor = 0.8*floorScore(P,Pmin)+0.2*proteinQuality. Other factors use the shared formulas unchanged. Score = 20*E + 15*P + 15*F + 20*C + 15*Q + 5*M + 5*S + 5*R. Deduction for criterion k = weight_k*(1-factor_k). Full credit at thresholds; partial credit follows shared clamped linear functions. Unrounded score >=95 meets target; >=90 and <95 requires optimization; <90 requires revision. Hard constraints override scores. Unknown inputs result in null score and an interval, not assumed zero or reweighting. Preserve provenance and estimates per nutrient. Reference sources: [USDA FDC](https://fdc.nal.usda.gov/data-documentation/), exact manufacturer labels, [FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-new-nutrition-and-supplement-facts-labels) and shared source precedence.
+
+## Snack parameters
+
+| Parameter | Snack |
+|---|---:|
+| Energy L,H (kcal) | 100,250 |
+| Protein minimum (g) | 10 |
+| Fiber minimum (g) | 3 |
+| Unsaturated fat ratio minimum | 0.75 |
+| Saturated fat maximum (g) | 2 |
+| Added sugar maximum (g) | 2.5 |
+| Sodium maximum (mg) | 250 |
+| Micronutrient target multiplier | 0.5 |
+
+Use the approved classification extension for resolved class mapping, micronutrient targets, and acceptance tests. No other numerical rules change.
 
 ## Worked synthetic tests
 

@@ -21,7 +21,8 @@ React, TypeScript and Vite. The initial scaffold uses plain CSS; Tailwind, chart
 ## Documentation
 - [Architecture and n-tier logical diagram](docs/architecture.md#logical-architecture)
 - [Requirements](docs/requirements.md)
-- [MNP v2.0 standard](docs/standards/mnp-v2.0.md)
+- [MNP v2.1 standard](docs/standards/mnp-v2.1.md)
+- [Approved MNP v2.1 classification and flexible planning extension](docs/standards/meal-classification-and-planning.md)
 
 ## Roadmap
 1. Recover historical recipes, five-day plan and grocery standard v3.0.
