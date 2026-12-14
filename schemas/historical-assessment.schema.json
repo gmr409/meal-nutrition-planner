@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MNP assessment archive v1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "recipeId",
+    "assessments"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0"
+    },
+    "recipeId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "assessments": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "revisionId",
+          "profileId",
+          "profileVersion",
+          "evaluationVersion",
+          "scoringClassId",
+          "parameterVersion",
+          "status",
+          "score",
+          "historicalScore",
+          "nutrients",
+          "provenance"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "revisionId": {
+            "type": "string"
+          },
+          "profileId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "profileVersion": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evaluationVersion": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "scoringClassId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "parameterVersion": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "const": "historical-provisional"
+          },
+          "score": {
+            "type": "null"
+          },
+          "historicalScore": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 100
+          },
+          "nutrients": {
+            "type": "object",
+            "additionalProperties": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            }
+          },
+          "provenance": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
