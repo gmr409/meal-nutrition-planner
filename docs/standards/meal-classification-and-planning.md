@@ -1,6 +1,6 @@
 # Meal classification and flexible planning extension v1.0
 
-Status: proposed MNP v2.1 extension for owner review, December 13, 2026. The owner requested variable meal frequency and classification-dependent scoring. The numerical parameters below are proposed MNP engineering choices, not published diet rules or individualized nutritional advice. Existing MNP v2.0 and profile v1.0 results remain reproducible.
+Status: Approved by the repository owner on December 13, 2026. The owner approved variable meal frequency and classification-dependent scoring. The numerical parameters below are approved MNP engineering choices, not published diet rules or individualized nutritional advice. Existing MNP v2.0 and profile v1.0 results remain reproducible.
 
 ## Classification and scoring context
 
@@ -20,7 +20,7 @@ Morning, afternoon and evening snacks use the snack class. A substantial post-wo
 
 ## Profile parameter extension
 
-Each profile version 1.1 retains its version 1.0 weights, food classifications, quality ratios, modifiers and breakfast/lunch/dinner thresholds. Add the following snack parameters. These are deliberately smaller than main-meal targets; they are project defaults proposed for review, not evidence of a dietary requirement.
+Each profile version 1.1 retains its version 1.0 weights, food classifications, quality ratios, modifiers and breakfast/lunch/dinner thresholds. Add the following snack parameters. These are deliberately smaller than main-meal targets; they are approved project defaults, not evidence of a dietary requirement.
 
 | Parameter per serving | South Beach | Abs Diet | Beach Abs |
 |---|---:|---:|---:|
@@ -78,4 +78,4 @@ These fixtures are synthetic. Automated implementation and tests remain pending.
 
 ## Versioning and rollout
 
-MNP v2.1 uses evaluation and optimization methodology v2.1 and profile versions 1.1. The extension is normative only after owner approval and merge; until then main retains v2.0. Preserve prior source versions through Git history and record assessment versions. Apply the extension alongside existing formulas; the class-specific parameter rules take precedence only for the new scoring context. No changes to approved main-meal numeric parameters, visual themes or technology stack.
+MNP v2.1 uses evaluation and optimization methodology v2.1 and profile versions 1.1. The extension is approved and becomes the active standard on main upon merge. Preserve prior source versions through Git history and record assessment versions. Apply the extension alongside existing formulas; the class-specific parameter rules take precedence only for the new scoring context. No changes to approved main-meal numeric parameters, visual themes or technology stack.
