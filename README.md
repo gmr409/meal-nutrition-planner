@@ -3,31 +3,34 @@
 A nutrition analysis, meal planning and grocery management application featuring standardized Meal Nutrition Profiles (MNP).
 
 ## Status
-Version 0.1.0: initial scaffold. The application shell is implemented; a provisional recipe storage bootstrap is present; verified meal records, MNP assets, planning and grocery workflows are pending. Build and browser tests have not yet been run.
+Version 0.1.0: application shell with reproducible tooling and runtime-validated domain contracts. One provisional recipe with two revisions and a separate historical archive is stored. The interactive meal library, nutrition engine, planning, grocery workflows and approved assets remain pending. Build and unit checks pass; browser tests have not been run.
 
 ## Development
-Install a supported Node.js release (Node 22 recommended), then run:
+Use Node 24.3.0 (`nvm use` reads `.nvmrc`) and npm 11.4.2, the verified environment. Node 22.13+, 24.x and 26+ satisfy tooling engine ranges; other versions have not been tested. Install from the lockfile:
 
 ```sh
-npm install
+npm ci
 npm run dev
 ```
 
 Create a production build with `npm run build` and preview with `npm run preview`.
 
+Run `npm run check` for lint, unit tests, TypeScript, curated-data validation and production build. Individual commands are `npm run lint`, `npm test` and `npm run validate:data`. Invalid data or broken references fail the build. Provisional source gaps are reported separately and do not certify scoring readiness. See [domain contracts and verification](docs/domain-contracts.md).
+
 ## Architecture
-React, TypeScript and Vite. The initial scaffold uses plain CSS; Tailwind, charts, schema validation and automated tests are planned. The MVP will bundle meal data with the site and store personal planning state in browser-local storage. GitHub Pages deployment is planned, not configured. A backend persistence strategy remains undecided.
+React, TypeScript and Vite with plain CSS. Zod provides runtime validation and inferred types; Ajv checks bootstrap JSON Schema; ESLint and Vitest provide linting and unit tests. The MVP will bundle validated meal data with the site and store personal planning state in browser-local storage. The current shell does not yet consume the catalog. GitHub Pages deployment is planned, not configured. A backend persistence strategy remains undecided.
 
 ## Documentation
 - [Architecture and n-tier logical diagram](docs/architecture.md#logical-architecture)
 - [Requirements](docs/requirements.md)
+- [Domain contracts and verification](docs/domain-contracts.md)
 - [Recipe storage and migration status](docs/recipe-storage.md)
 - [MNP v2.1 standard](docs/standards/mnp-v2.1.md)
 - [Approved MNP v2.1 classification and flexible planning extension](docs/standards/meal-classification-and-planning.md)
 
 ## Roadmap
 1. Recover historical recipes, five-day plan and grocery standard v3.0.
-2. Define ingredient and meal schemas, nutrient provenance and scoring rules.
+2. Extend the validated domain contracts with sourced ingredients and executable versions of the approved scoring parameters.
 3. Optimize meals and publish individual profiles with MNP visuals.
 4. Implement weekly meal planning and serving adjustment.
 5. Implement grocery aggregation and shopping checklists.

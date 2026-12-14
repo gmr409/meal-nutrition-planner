@@ -25,4 +25,6 @@ The MVP bundles meal and ingredient data with the site and stores private plans 
 
 For MNP-002, MNP-004, MNP-007 and MNP-008, implement the [approved v2.1 classification extension](standards/meal-classification-and-planning.md) before implementation.
 
+MNP-001/MNP-002 implementation: reproducible tooling, runtime contracts, build-time structural/reference validation, classification context and flexible plan validation are implemented. The lockfile is included in the repository. Verification and remaining data-readiness gaps are recorded in [domain contracts](domain-contracts.md). Scoring, daily aggregation and optimization scenarios belong to MNP-004/MNP-007/MNP-008 and are not claimed complete here.
+
 Recipe storage bootstrap: [initial schema and migrated recipe](recipe-storage.md). Complete production domain validation, ingredient reconciliation, machine-readable profiles and assessment schema under MNP-002/MNP-004. Complete source recovery and duplicate checks under MNP-003; publish approved assets under MNP-009.

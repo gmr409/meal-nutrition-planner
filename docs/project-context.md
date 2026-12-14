@@ -13,7 +13,7 @@ Meal Nutrition Planner is a single-user web application for nutritional analysis
 - Support variety, fat loss, muscle development, recovery and adherence without publishing personal health information.
 
 ## Current baseline
-Version 0.1.0 contains a placeholder application shell and foundational documentation. Build, tests and deployment are unverified. No license selected. Plain CSS is implemented; Tailwind, Recharts, Zod, Vitest and Playwright are proposed, not installed.
+Version 0.1.0 contains a placeholder application shell, validated domain contracts and foundational documentation. Build, lint, unit tests and curated-data validation are verified; browser behavior and deployment remain unverified. No license selected. Plain CSS, Zod, Ajv, ESLint and Vitest are implemented. Tailwind, Recharts and Playwright remain proposals. See [domain contracts](domain-contracts.md) for verification and remaining scope.
 
 ## Scope
 Recover every previously discussed meal, including the original five-day plan, optimize recipes, produce MNPs and individual pages, and support weekly planning and grocery aggregation. Do not claim migration completeness until source records are reconciled.

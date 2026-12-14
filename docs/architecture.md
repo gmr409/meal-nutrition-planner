@@ -44,3 +44,7 @@ Represent each plan day as an ordered collection of planned meal entries, each r
 ## Curated recipe storage
 
 The initial storage contract is documented in [recipe storage](recipe-storage.md). Curated JSON recipes and immutable revisions reside in data/recipes, historical assessment archives in data/assessments, and published meal assets in public/assets/meals. The ingredient and executable profile catalogs remain pending. This does not introduce backend persistence or change the static-first deployment model.
+
+## Implemented domain boundary
+
+`src/domain` provides storage-independent Zod contracts, reference and readiness validation, classification context resolution and compatible-unit helpers. `scripts/validate-data.ts` validates curated files before every production build, using the bootstrap JSON Schemas and runtime contracts. The application shell is not yet connected to this catalog. Nutrition calculation, daily aggregation, scoring, optimization and browser persistence remain future work. See [domain contracts](domain-contracts.md).
