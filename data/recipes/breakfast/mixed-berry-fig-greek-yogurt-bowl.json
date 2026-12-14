@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "1.0",
+  "id": "mixed-berry-fig-greek-yogurt-bowl",
+  "name": "Mixed Berry, Fig & Greek Yogurt Protein Bowl",
+  "categoryIds": [
+    "breakfast"
+  ],
+  "migrationStatus": "provisional",
+  "notes": [
+    "Original recipe is a photo-based reconstruction, not a confirmed recipe from the source creator.",
+    "Breakfast is a proposed catalog classification. No profile was identified for the historical score.",
+    "Possible overlap with optimized blueberry and banana protein bowl in the provisional meal inventory; reconcile before declaring distinct meal count."
+  ],
+  "revisions": [
+    {
+      "id": "r1",
+      "parentRevisionId": null,
+      "kind": "original",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "greek-yogurt-plain",
+          "name": "Plain Greek yogurt",
+          "quantity": {
+            "amount": 250,
+            "unit": "g",
+            "edibleGrams": 250,
+            "status": "estimated",
+            "note": "Nonfat was assumed in the historical analysis; not confirmed."
+          },
+          "sourceStatus": "photo-inferred"
+        },
+        {
+          "ingredientId": "banana",
+          "name": "Banana",
+          "quantity": {
+            "amount": 1,
+            "unit": "medium",
+            "edibleGrams": null,
+            "status": "estimated"
+          },
+          "sourceStatus": "photo-inferred"
+        },
+        {
+          "ingredientId": "fig-fresh",
+          "name": "Fresh fig",
+          "quantity": {
+            "amount": 2,
+            "unit": "each",
+            "edibleGrams": null,
+            "status": "estimated"
+          },
+          "sourceStatus": "photo-inferred"
+        },
+        {
+          "ingredientId": "blueberries",
+          "name": "Blueberries",
+          "quantity": {
+            "amount": 0.5,
+            "unit": "cup",
+            "edibleGrams": null,
+            "status": "estimated"
+          },
+          "sourceStatus": "photo-inferred"
+        },
+        {
+          "ingredientId": "raspberries",
+          "name": "Raspberries",
+          "quantity": {
+            "amount": 0.5,
+            "unit": "cup",
+            "edibleGrams": null,
+            "status": "estimated"
+          },
+          "sourceStatus": "photo-inferred"
+        },
+        {
+          "ingredientId": "peanut-butter-natural",
+          "name": "Natural peanut butter",
+          "quantity": {
+            "amount": 1,
+            "unit": "tbsp",
+            "edibleGrams": null,
+            "status": "estimated",
+            "note": "Identity of spread in source image was assumed."
+          },
+          "sourceStatus": "photo-inferred"
+        }
+      ],
+      "preparation": null,
+      "preparationMinutes": null,
+      "assessmentRefs": [
+        "mixed-berry-fig-greek-yogurt-bowl-r1-legacy"
+      ],
+      "assets": [
+        {
+          "role": "original-reference",
+          "path": null,
+          "status": "excluded",
+          "provenance": "Third-party social-media screenshot supplied as a reference; public redistribution permission unverified.",
+          "altText": "Bowl of yogurt, banana, figs, blueberries and raspberries."
+        }
+      ],
+      "provenance": "Historical photo-based analysis; original portions estimated and source recipe unverified.",
+      "status": "provisional"
+    },
+    {
+      "id": "r2",
+      "parentRevisionId": "r1",
+      "kind": "optimized",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "greek-yogurt-plain",
+          "name": "Plain Greek yogurt",
+          "quantity": {
+            "amount": 250,
+            "unit": "g",
+            "edibleGrams": 250,
+            "status": "estimated",
+            "note": "Nonfat was assumed in the historical analysis; not confirmed."
+          },
+          "sourceStatus": "historical-proposal"
+        },
+        {
+          "ingredientId": "banana",
+          "name": "Banana",
+          "quantity": {
+            "amount": 0.5,
+            "unit": "medium",
+            "edibleGrams": null,
+            "status": "estimated"
+          },
+          "sourceStatus": "historical-proposal"
+        },
+        {
+          "ingredientId": "fig-fresh",
+          "name": "Fresh fig",
+          "quantity": {
+            "amount": 1,
+            "unit": "each",
+            "edibleGrams": null,
+            "status": "estimated"
+          },
+          "sourceStatus": "historical-proposal"
+        },
+        {
+          "ingredientId": "blueberries",
+          "name": "Blueberries",
+          "quantity": {
+            "amount": 0.5,
+            "unit": "cup",
+            "edibleGrams": null,
+            "status": "estimated"
+          },
+          "sourceStatus": "historical-proposal"
+        },
+        {
+          "ingredientId": "raspberries",
+          "name": "Raspberries",
+          "quantity": {
+            "amount": 0.5,
+            "unit": "cup",
+            "edibleGrams": null,
+            "status": "estimated"
+          },
+          "sourceStatus": "historical-proposal"
+        },
+        {
+          "ingredientId": "peanut-butter-natural",
+          "name": "Natural peanut butter",
+          "quantity": {
+            "amount": 1,
+            "unit": "tbsp",
+            "edibleGrams": null,
+            "status": "estimated",
+            "note": "Identity of spread in source image was assumed."
+          },
+          "sourceStatus": "historical-proposal"
+        },
+        {
+          "ingredientId": "whey-protein-isolate",
+          "name": "Whey protein isolate",
+          "quantity": {
+            "amount": 25,
+            "unit": "g",
+            "edibleGrams": 25,
+            "status": "estimated"
+          },
+          "sourceStatus": "historical-proposal"
+        },
+        {
+          "ingredientId": "chia-seeds",
+          "name": "Chia seeds",
+          "quantity": {
+            "amount": 1,
+            "unit": "tsp",
+            "edibleGrams": null,
+            "status": "estimated"
+          },
+          "sourceStatus": "historical-proposal"
+        }
+      ],
+      "preparation": null,
+      "preparationMinutes": null,
+      "assessmentRefs": [
+        "mixed-berry-fig-greek-yogurt-bowl-r2-legacy"
+      ],
+      "assets": [
+        {
+          "role": "optimized-illustration",
+          "path": null,
+          "status": "pending",
+          "provenance": "AI-generated illustrative meal image recovered from original conversation; binary publication pending.",
+          "altText": "Greek yogurt bowl topped with sliced banana, halved fig, berries, peanut butter and chia seeds."
+        },
+        {
+          "role": "mnp-infographic",
+          "path": null,
+          "status": "excluded",
+          "provenance": "Historical generated infographic uses provisional nutrition and nonauthoritative layout; regenerate from structured data after reassessment."
+        }
+      ],
+      "provenance": "Historical optimization proposal; ingredient quantities corroborated against generated infographic, not measured or independently nutritionally verified.",
+      "status": "provisional",
+      "changes": [
+        "Reduce banana from one medium to half a medium.",
+        "Reduce fresh figs from two to one.",
+        "Add 25 g whey protein isolate.",
+        "Add one teaspoon chia seeds.",
+        "Historical rationale: increase protein and fiber and reduce fruit sugar load; quantitative benefit requires recalculation."
+      ]
+    }
+  ]
+}
