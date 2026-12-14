@@ -21,7 +21,7 @@ React, TypeScript and Vite. The initial scaffold uses plain CSS; Tailwind, chart
 ## Documentation
 - [Architecture and n-tier logical diagram](docs/architecture.md#logical-architecture)
 - [Requirements](docs/requirements.md)
-- [MNP v1.0 standard](docs/standards/mnp-v1.0.md)
+- [MNP v2.0 standard](docs/standards/mnp-v2.0.md)
 
 ## Roadmap
 1. Recover historical recipes, five-day plan and grocery standard v3.0.
@@ -35,7 +35,7 @@ React, TypeScript and Vite. The initial scaffold uses plain CSS; Tailwind, chart
 See the [development roadmap](docs/roadmap.md) for scope and dependencies.
 
 ## Privacy and nutrition
-This repository is public. Do not commit personal health data, private plans or credentials. Nutritional values are estimates unless verified; qualitative scores are not validated clinical measures. No license has been selected yet.
+This repository is public. Do not commit personal health data, private plans or credentials. Nutritional values are estimates unless verified; MNP scores are not validated clinical measures. Historical scores remain provisional until recalculated under the approved rubric. No license has been selected yet.
 
 ## Approved visual design
 
