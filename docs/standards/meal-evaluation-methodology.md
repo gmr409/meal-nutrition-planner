@@ -1,6 +1,6 @@
-# Meal evaluation methodology v2.0 (proposed)
+# Meal evaluation methodology v2.0
 
-Status: Draft for owner approval. All numeric thresholds and scoring functions in this specification are MNP engineering choices, not published diet rules or clinical targets. Historical scores are provisional and must not be silently migrated. Scope: adult general meal evaluation, not medical diet prescription or daily energy planning.
+Status: Approved by the repository owner on December 13, 2026. All numeric thresholds and scoring functions in this specification are MNP engineering choices, not published diet rules or clinical targets. Historical scores are provisional and must not be silently migrated. Scope: adult general meal evaluation, not medical diet prescription or daily energy planning.
 
 ## Inputs and nutrient calculation
 
