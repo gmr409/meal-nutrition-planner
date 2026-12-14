@@ -29,3 +29,7 @@ This inventory is transcribed from prior project discussion, not independently r
 
 ## Reconciliation
 Recover original recipes and portions, compare overlapping beef dishes, verify plan membership, resolve image-versus-text ingredient discrepancies, calculate nutrition from documented sources and retain revision history. Do not treat the 22 candidates as 22 verified distinct meals.
+
+## Migrated provisional record
+
+- [Mixed Berry, Fig & Greek Yogurt Protein Bowl](../data/recipes/breakfast/mixed-berry-fig-greek-yogurt-bowl.json): original r1 and proposed optimized r2; historical qualitative scores 89 and 97 retained in [assessment archive](../data/assessments/mixed-berry-fig-greek-yogurt-bowl-legacy.json). Do not increase the distinct meal count until overlap with the blueberry and banana protein bowl is resolved. The recipe remains provisional; no current MNP v2.1 assessment or committed meal image exists.
