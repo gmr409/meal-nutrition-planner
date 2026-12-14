@@ -1,11 +1,11 @@
 # Agent instructions
 
-Read docs/project-context.md, docs/architecture.md, docs/requirements.md, docs/roadmap.md, docs/design-system.md, docs/meal-inventory.md and docs/standards/mnp-v1.0.md before implementation.
+Read docs/project-context.md, docs/architecture.md, docs/requirements.md, docs/roadmap.md, docs/design-system.md, docs/meal-inventory.md and docs/standards/mnp-v2.0.md before implementation.
 
 - Preserve React, TypeScript and Vite unless an architectural change is documented.
 - Keep domain logic independent of UI. Validate data and test calculations.
 - Never invent historical recipes, nutrient values, scores or source citations. Mark missing values explicitly.
-- Treat scores as qualitative until a documented rubric is approved.
+- Apply the approved MNP v2.0 rubric; preserve historical scores as provisional until recalculated.
 - Keep personal health data, credentials and private plans out of this public repository.
 - Use accessible, responsive UI and stable meal IDs. Store private planning state locally.
 - Run build and relevant tests before reporting completion. Report failures and untested behavior.
@@ -32,4 +32,4 @@ Read docs/project-context.md, docs/architecture.md, docs/requirements.md, docs/r
 
 ## Nutrition engine governance
 
-Read docs/standards/meal-evaluation-methodology.md, docs/standards/meal-optimization-methodology.md and docs/standards/nutrition-profiles/ before nutrition engine implementation. Treat these numeric rules as proposed until owner approval. Use the selected profile version for both scoring and optimization. Preserve missing data, provenance, recipe revisions and unrounded score comparisons. Do not certify historical scores or claim clinical validation.
+Read docs/standards/meal-evaluation-methodology.md, docs/standards/meal-optimization-methodology.md and docs/standards/nutrition-profiles/ before nutrition engine implementation. These numeric rules were approved on December 13, 2026. Implement the approved versions and execute their acceptance tests. Changes require explicit owner approval and a version increment. Use the selected profile version for both scoring and optimization. Preserve missing data, provenance, recipe revisions and unrounded score comparisons. Do not certify historical scores or claim clinical validation.
