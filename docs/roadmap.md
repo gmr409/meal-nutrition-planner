@@ -5,7 +5,7 @@
 | MNP-001 | Baseline and tooling | Install dependencies, commit lockfile, build successfully, configure lint and unit tests; record results. |
 | MNP-002 | Domain model | Stable IDs, typed ingredient/meal/plan/classification schemas, provenance, explicit unknown nutrients and compatible units. |
 | MNP-003 | Meal migration | Reconcile original five-day plan, other discussed meals and grocery standard; record source gaps and duplicates. |
-| MNP-004 | Nutrition engine | Calculate serving-scaled totals; preserve unknown values; test units and rounding. Implement the approved [MNP v2.0](standards/mnp-v2.0.md) evaluation, optimization and three nutrition profiles; pass their synthetic acceptance tests. |
+| MNP-004 | Nutrition engine | Calculate serving-scaled totals; preserve unknown values; test units and rounding. Implement the approved [MNP v2.1](standards/mnp-v2.1.md) evaluation, optimization and three nutrition profiles; pass their synthetic acceptance tests. |
 | MNP-005 | UI foundation | Responsive navigation, dashboard, accessible controls, design tokens and reusable components. |
 | MNP-006 | Meal library | Search/filter, stable detail routes, ingredient portions, nutrition, optimization notes and MNP layout for every recovered meal. |
 | MNP-007 | Weekly planner | Seven-day grid, variable ordered meal entries per day, optional timing, meal selection, serving adjustments, daily totals, persistence and reset. |
@@ -23,4 +23,4 @@ Dependencies: 001 precedes implementation; 002 precedes 004, 006, 007 and 008. M
 
 The MVP bundles meal and ingredient data with the site and stores private plans locally. Backend capabilities are future work: MNP-012 precedes MNP-013 through MNP-016. MNP-011 provides a local recovery option without deciding the backend strategy. Ordering and release scope for future work remain open.
 
-For MNP-002, MNP-004, MNP-007 and MNP-008, review the [proposed v2.1 classification extension](standards/meal-classification-and-planning.md) before implementation.
+For MNP-002, MNP-004, MNP-007 and MNP-008, implement the [approved v2.1 classification extension](standards/meal-classification-and-planning.md) before implementation.
