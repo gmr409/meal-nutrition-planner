@@ -1,7 +1,7 @@
 # Requirements
 
 1. Search and filter a meal library; provide a permanent page for every meal and its MNP.
-2. Plan breakfast, lunch and dinner across a week, adjust servings and display daily nutrient totals.
+2. Plan a variable number of meals across each day of a week, including repeated or custom occasions, adjust servings and display daily nutrient totals.
 3. Aggregate planned ingredients into a department-grouped grocery checklist.
 4. Preserve source provenance, recipe revisions and estimated versus verified values.
 5. Support responsive desktop and mobile layouts and keyboard navigation.
@@ -13,3 +13,7 @@ Recover the original five-day plan and Master Nutritional Grocery List v3.0 befo
 ## Approved nutrition engine requirements
 
 Select a versioned nutrition profile (Abs Diet, South Beach or Beach Abs) before scoring. Calculate reproducible per-serving nutrients, criterion points, deductions, score intervals and provenance. Optimize against the same selected profile with a minimum unrounded score of 95 and explicit feasibility and search-limit outcomes. See [evaluation](standards/meal-evaluation-methodology.md) and [optimization](standards/meal-optimization-methodology.md). Numeric rules were approved on December 13, 2026. See [MNP v2.0](standards/mnp-v2.0.md).
+
+## Flexible planning extension
+
+See [classification and planning extension](standards/meal-classification-and-planning.md) for the proposed v2.1 scoring parameters, data contract and acceptance scenarios. Do not activate proposed numeric rules before approval.
