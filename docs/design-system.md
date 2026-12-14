@@ -36,9 +36,9 @@ Meal cards, search/filter controls, nutrition tables, macro bars, weekly calenda
 
 Display meal name, stable ID, category, serving size, photograph, score out of 100, recipe revision and nutritional verification status. Show calories, protein, carbohydrates, total fat, fiber, sodium, saturated fat and added sugar. Include exact ingredient quantities, preparation instructions and timing, eight weighted assessment criteria, relevant micronutrients and omega-3, allergens, dietary considerations and grocery integration. Preserve total sugar and macro distribution where available. Mark unavailable values explicitly.
 
-Minimum acceptable meal score: 95/100. Scores are qualitative and provisional until the rubric and inputs support reproducible assessment. Use textual status labels alongside any score colors: 95–100 meets standard; 90–94 requires optimization; below 90 requires revision. Protein blue, carbohydrates green and fat gold remain semantic chart conventions, subject to contrast testing.
+Minimum acceptable meal score: 95/100. Apply the approved MNP v2.0 rubric. Historical scores remain provisional until recalculated. Use textual status labels alongside any score colors: 95–100 meets standard; 90–94 requires optimization; below 90 requires revision. Protein blue, carbohydrates green and fat gold remain semantic chart conventions, subject to contrast testing.
 
-See [MNP content standard](standards/mnp-v1.0.md).
+See [MNP v2.0 functional standard](standards/mnp-v2.0.md).
 
 ## Images
 

@@ -1,6 +1,6 @@
 # South Beach evaluation profile v1.0
 
-Status: Draft for owner approval. Profile ID: south-beach. Uses [shared evaluation methodology v2.0](../meal-evaluation-methodology.md) and [optimization methodology](../meal-optimization-methodology.md). All numerical rules are MNP proposals, not clinical or author-defined standards.
+Status: Approved by the repository owner on December 13, 2026. Profile ID: south-beach. Uses [shared evaluation methodology v2.0](../meal-evaluation-methodology.md) and [optimization methodology](../meal-optimization-methodology.md). All numerical rules are approved MNP engineering rules, not clinical or author-defined standards.
 
 ## Dietary foundation
 

@@ -1,10 +1,10 @@
 # Beach Abs evaluation profile v1.0
 
-Status: Draft for owner approval. Profile ID: beach-abs. Uses [shared evaluation methodology v2.0](../meal-evaluation-methodology.md) and [optimization methodology](../meal-optimization-methodology.md). All numerical rules are MNP proposals, not clinical or author-defined standards.
+Status: Approved by the repository owner on December 13, 2026. Profile ID: beach-abs. Uses [shared evaluation methodology v2.0](../meal-evaluation-methodology.md) and [optimization methodology](../meal-optimization-methodology.md). All numerical rules are approved MNP engineering rules, not clinical or author-defined standards.
 
 ## Dietary foundation
 
-Custom MNP hybrid of [Zinczenko's Abs Diet](https://www.menshealth.com/weight-loss/a19527589/weight-loss-abs-diet-and-nutrition-rules/) and [South Beach as described by Mayo Clinic](https://www.mayoclinic.org/healthy-lifestyle/weight-loss/in-depth/south-beach-diet/art-20048491). Retains previously agreed eight criterion weights. Thresholds and modifiers are proposed project rules, not a published diet.
+Custom MNP hybrid of [Zinczenko's Abs Diet](https://www.menshealth.com/weight-loss/a19527589/weight-loss-abs-diet-and-nutrition-rules/) and [South Beach as described by Mayo Clinic](https://www.mayoclinic.org/healthy-lifestyle/weight-loss/in-depth/south-beach-diet/art-20048491). Retains previously agreed eight criterion weights. Thresholds and modifiers are approved project rules, not a published diet.
 
 Use the Power 12-inspired grouping modifier in the protein factor. Primary groups: almonds/other nuts; beans/legumes; spinach/other green vegetables; low-fat dairy; unsweetened oatmeal; eggs; lean meats/fish; natural peanut butter; olive oil; whole-grain breads/cereals; whey; berries. Map each ingredient to at most one qualifying group, with natural peanut butter, olive oil and whey assigned to their specific groups rather than broader categories. Apply shared minimum portion rules. Group mapping is an MNP adaptation.
 

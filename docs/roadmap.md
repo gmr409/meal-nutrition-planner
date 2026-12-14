@@ -5,7 +5,7 @@
 | MNP-001 | Baseline and tooling | Install dependencies, commit lockfile, build successfully, configure lint and unit tests; record results. |
 | MNP-002 | Domain model | Stable IDs, typed ingredient/meal/plan schemas, provenance, explicit unknown nutrients and compatible units. |
 | MNP-003 | Meal migration | Reconcile original five-day plan, other discussed meals and grocery standard; record source gaps and duplicates. |
-| MNP-004 | Nutrition engine | Calculate serving-scaled totals; preserve unknown values; test units and rounding. Review the documented proposed [evaluation](standards/meal-evaluation-methodology.md), [optimization](standards/meal-optimization-methodology.md) and three nutrition profiles for approval; implement only approved versions and pass their synthetic acceptance tests. |
+| MNP-004 | Nutrition engine | Calculate serving-scaled totals; preserve unknown values; test units and rounding. Implement the approved [MNP v2.0](standards/mnp-v2.0.md) evaluation, optimization and three nutrition profiles; pass their synthetic acceptance tests. |
 | MNP-005 | UI foundation | Responsive navigation, dashboard, accessible controls, design tokens and reusable components. |
 | MNP-006 | Meal library | Search/filter, stable detail routes, ingredient portions, nutrition, optimization notes and MNP layout for every recovered meal. |
 | MNP-007 | Weekly planner | Seven-day grid, meal selection, serving adjustments, daily totals, persistence and reset. |
