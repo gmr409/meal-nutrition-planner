@@ -36,3 +36,7 @@ The backend persistence strategy is undecided. Future work should support cross-
 
 ## Data boundaries
 Ingredient records define canonical units and grocery categories. Meal records reference ingredients and serving quantities. Plans reference meal IDs and serving multipliers. Grocery aggregation sums compatible units only. Nutrient totals must preserve missing values rather than treating them as zero.
+
+## Flexible meal planning
+
+Represent each plan day as an ordered collection of planned meal entries, each referencing a recipe revision, serving multiplier, occasion and scoring class. Timing is optional. Do not encode breakfast, lunch and dinner as fixed fields. See [classification and planning extension](standards/meal-classification-and-planning.md) for the proposed versioned scoring context and daily aggregation contract.
