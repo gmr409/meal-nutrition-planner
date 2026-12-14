@@ -7,7 +7,7 @@ Meal Nutrition Planner is a single-user web application for nutritional analysis
 - Public repository: gmr409/meal-nutrition-planner.
 - Static-first React, TypeScript and Vite; GitHub Pages intended.
 - Structured meal and ingredient data, local browser planning state.
-- [MNP v2.0](standards/mnp-v2.0.md) is approved as of December 13, 2026. The visual design standard remains v1.0, with desktop and mobile references linked in design-system.md.
+- [MNP v2.1](standards/mnp-v2.1.md) is approved as of December 13, 2026. The visual design standard remains v1.0, with desktop and mobile references linked in design-system.md.
 - Master Nutritional Grocery List v3.0 is the intended ingredient standard. Its full source is not yet recovered.
 - Target meal score is 95/100. Historical scores remain provisional until recalculated under the approved rubric. Scores are not validated clinical measures.
 - Support variety, fat loss, muscle development, recovery and adherence without publishing personal health information.
