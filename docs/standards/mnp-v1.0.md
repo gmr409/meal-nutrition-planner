@@ -12,4 +12,4 @@ Follow [MNP Design Standard v1.0](../design-system.md): Option B editorial deskt
 
 ## Successor methodology
 
-See the approved [MNP v2.0](mnp-v2.0.md) specification for the current evaluation and optimization requirements. Historical meal scores remain provisional until recalculated.
+See the approved [MNP v2.1](mnp-v2.1.md) specification for the current evaluation and optimization requirements. Historical meal scores remain provisional until recalculated.
