@@ -24,3 +24,5 @@ Dependencies: 001 precedes implementation; 002 precedes 004, 006, 007 and 008. M
 The MVP bundles meal and ingredient data with the site and stores private plans locally. Backend capabilities are future work: MNP-012 precedes MNP-013 through MNP-016. MNP-011 provides a local recovery option without deciding the backend strategy. Ordering and release scope for future work remain open.
 
 For MNP-002, MNP-004, MNP-007 and MNP-008, implement the [approved v2.1 classification extension](standards/meal-classification-and-planning.md) before implementation.
+
+Recipe storage bootstrap: [initial schema and migrated recipe](recipe-storage.md). Complete production domain validation, ingredient reconciliation, machine-readable profiles and assessment schema under MNP-002/MNP-004. Complete source recovery and duplicate checks under MNP-003; publish approved assets under MNP-009.
