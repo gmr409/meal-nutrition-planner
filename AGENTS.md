@@ -29,3 +29,7 @@ Read docs/project-context.md, docs/architecture.md, docs/requirements.md, docs/r
 - Review `git status` and summarize changes, verification results, outstanding work and the current branch.
 - Explain whether changes are committed, merged and pushed so another workstation can access them. Outside the "end session" instruction, commit or push only when authorized by the user.
 - Do not assume browser-local plans transfer between workstations. They remain on the originating browser until a transfer or sync feature is implemented.
+
+## Nutrition engine governance
+
+Read docs/standards/meal-evaluation-methodology.md, docs/standards/meal-optimization-methodology.md and docs/standards/nutrition-profiles/ before nutrition engine implementation. Treat these numeric rules as proposed until owner approval. Use the selected profile version for both scoring and optimization. Preserve missing data, provenance, recipe revisions and unrounded score comparisons. Do not certify historical scores or claim clinical validation.
