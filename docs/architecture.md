@@ -39,4 +39,4 @@ Ingredient records define canonical units and grocery categories. Meal records r
 
 ## Flexible meal planning
 
-Represent each plan day as an ordered collection of planned meal entries, each referencing a recipe revision, serving multiplier, occasion and scoring class. Timing is optional. Do not encode breakfast, lunch and dinner as fixed fields. See [classification and planning extension](standards/meal-classification-and-planning.md) for the proposed versioned scoring context and daily aggregation contract.
+Represent each plan day as an ordered collection of planned meal entries, each referencing a recipe revision, serving multiplier, occasion and scoring class. Timing is optional. Do not encode breakfast, lunch and dinner as fixed fields. See [classification and planning extension](standards/meal-classification-and-planning.md) for the approved versioned scoring context and daily aggregation contract.
