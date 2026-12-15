@@ -3,7 +3,12 @@
 A nutrition analysis, meal planning and grocery management application featuring standardized Meal Nutrition Profiles (MNP).
 
 ## Status
-Version 0.1.0: application shell with reproducible tooling and runtime-validated domain contracts. One provisional recipe with two revisions and a separate historical archive is stored. The interactive meal library, nutrition engine, planning, grocery workflows and approved assets remain pending. Build and unit checks pass; browser tests have not been run.
+The app supports MNP v2.1 assessments and bounded optimization, immutable recipe revisions, nutrition comparisons, weekly meal plans, and grocery checklists. It includes the provisional yogurt bowl and its original and proposed optimized revisions. Historical scores remain provisional.
+
+## GitHub Pages
+The Pages workflow runs tests and builds the static Vite bundle on main. Select **GitHub Actions** under **Settings → Pages → Build and deployment → Source** to activate publishing. The app uses relative assets and hash routes for the project URL.
+
+Private plans and user-entered recipe data live in browser-local storage. Settings exports a JSON copy. Browser data is scoped to each hosting address.
 
 ## Development
 Use Node 24.3.0 (`nvm use` reads `.nvmrc`) and npm 11.4.2, the verified environment. Node 22.13+, 24.x and 26+ satisfy tooling engine ranges; other versions have not been tested. Install from the lockfile:
@@ -18,7 +23,7 @@ Create a production build with `npm run build` and preview with `npm run preview
 Run `npm run check` for lint, unit tests, TypeScript, curated-data validation and production build. Individual commands are `npm run lint`, `npm test` and `npm run validate:data`. Invalid data or broken references fail the build. Provisional source gaps are reported separately and do not certify scoring readiness. See [domain contracts and verification](docs/domain-contracts.md).
 
 ## Architecture
-React, TypeScript and Vite with plain CSS. Zod provides runtime validation and inferred types; Ajv checks bootstrap JSON Schema; ESLint and Vitest provide linting and unit tests. The MVP will bundle validated meal data with the site and store personal planning state in browser-local storage. The current shell does not yet consume the catalog. GitHub Pages deployment is planned, not configured. A backend persistence strategy remains undecided.
+React, TypeScript and Vite with plain CSS. Zod provides runtime validation and inferred types; Ajv checks bootstrap JSON Schema; ESLint and Vitest provide linting and unit tests. The app bundles curated recipes with the site and stores personal planning state in browser-local storage. A backend persistence strategy remains undecided.
 
 ## Documentation
 - [Architecture and n-tier logical diagram](docs/architecture.md#logical-architecture)
@@ -44,4 +49,4 @@ This repository is public. Do not commit personal health data, private plans or 
 
 ## Approved visual design
 
-The authoritative [MNP Design Standard v1.0](docs/design-system.md) specifies the editorial desktop layout, mobile-first meal card, split-panel infographic, Botanical light theme and Graphite dark theme. Implementation and accessibility testing remain pending.
+The authoritative [MNP Design Standard v1.0](docs/design-system.md) specifies the editorial desktop layout, mobile-first meal card, split-panel infographic, Botanical light theme and Graphite dark theme. The app uses the approved themes and responsive meal profile layouts.

@@ -13,6 +13,7 @@
     "check": "npm run lint && npm test && npm run build"
   },
   "dependencies": {
+    "marked": "^18.4.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "zod": "^4.6.7"
